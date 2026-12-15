@@ -73,15 +73,6 @@ why there was no video. That is the safety rule working, not an error.
 
 ---
 
-## 📊 My homework answers
-| Q | Answer |
-|---|---|
-| Q1: tool calls with an Endpoint | 3 |
-| Q2: pictures from the Job | 4 |
-| Q3: cost per picture | $0.03 |
-| Q4: PASS with the shorter checklist | 2 |
-| Q5: matching verdicts out of 15 | 15 |
-| Q6: reviews with one batch | 2 (no video) |
 
 ---
 
